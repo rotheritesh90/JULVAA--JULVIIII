@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | Professional Bio</title>
+  <style>
+    :root {
+      --primary: #2b4c7e;      /* Deep navy blue */
+      --accent: #c59b27;       /* Subtle gold accent */
+      --bg: #f4f6f9;           /* Soft light gray background */
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Header / Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary), #1d3557);
+      color: #ffffff;
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--accent);
+      background-color: #e5e7eb;
+    }
+
+    .hero-info h1 {
+      font-size: 2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-info .subtitle {
+      font-size: 1.05rem;
+      color: #dbeafe;
+      margin-bottom: 0.8rem;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+    }
+
+    /* Content Sections */
+    .content {
+      padding: 2rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .about-text {
+      color: #374151;
+    }
+
+    /* Info Grid */
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .detail-box {
+      background: #f9fafb;
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--accent);
+    }
+
+    .detail-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    .detail-value {
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 0.2rem;
+    }
+
+    /* Interests Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .tag {
+      background: #eef2ff;
+      color: var(--primary);
+      padding: 0.4rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #f9fafb;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .badges {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top Banner -->
+    <header class="hero">
+      <!-- Replace 'profile.jpg' with your own image file uploaded to GitHub -->
+      <img src="https://via.placeholder.com/150" alt="Profile Photo" class="avatar" />
+      <div class="hero-info">
+        <h1>Full Name</h1>
+        <p class="subtitle">Software Engineer | Tech Enthusiast</p>
+        <div class="badges">
+          <span class="badge">Location: City, State</span>
+          <span class="badge">Languages: English, Hindi</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Details -->
+    <main class="content">
+      <!-- About Section -->
+      <section>
+        <h2>About Me</h2>
+        <p class="about-text">
+          Hello! I am a grounded, career-focused person who enjoys balancing work with family values, travel, and continuous learning. I believe in mutual respect, clear communication, and keeping a positive outlook on life.
+        </p>
+      </section>
+
+      <!-- Personal & Professional Overview -->
+      <section>
+        <h2>Personal &amp; Career Details</h2>
+        <div class="details-grid">
+          <div class="detail-box">
+            <div class="detail-label">Education</div>
+            <div class="detail-value">B.Tech / Bachelor's Degree</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">Profession</div>
+            <div class="detail-value">Your Role / Field</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">Current City</div>
+            <div class="detail-value">City, State</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">Family Background</div>
+            <div class="detail-value">Nuclear / Joint Family</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">Lifestyle</div>
+            <div class="detail-value">Vegetarian / Non-Vegetarian</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">Looking For</div>
+            <div class="detail-value">Genuine connection &amp; shared values</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hobbies & Interests -->
+      <section>
+        <h2>Hobbies &amp; Interests</h2>
+        <div class="tags">
+          <span class="tag">Reading</span>
+          <span class="tag">Traveling</span>
+          <span class="tag">Fitness</span>
+          <span class="tag">Music</span>
+          <span class="tag">Cooking</span>
+          <span class="tag">Photography</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Hosted on GitHub Pages • Replace placeholder text with your own details.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
